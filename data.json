@@ -1,0 +1,42 @@
+{
+  "rtl": false,
+  "fullName": "John Doe",
+  "jobTitle": "Sales Executive",
+  "location": "Cairo, Egypt",
+  "email": "john@example.com",
+  "phone": "+20 100 123 4567",
+  "linkedin": "https://linkedin.com/in/johndoe",
+  "website": "https://johndoe.dev",
+
+  "summary": "Results-driven sales professional with 6+ years experience in real estate lead generation, consultative selling, and CRM automation. Proven track record growing pipeline and closing high-value deals.",
+
+  "skills": ["Lead Generation","Negotiation","CRM (HubSpot/Notion)","Market Research","Ads Strategy","Copywriting","Data Analysis","Automation (Make/n8n)"],
+
+  "experience": [
+    {
+      "title": "Sales Executive",
+      "company": "Alpha Realty",
+      "period": "2019 – Present",
+      "location": "Cairo, EG",
+      "bullets": [
+        "Closed 60+ transactions worth $8.5M; average conversion rate 23%.",
+        "Built automated follow-ups in CRM; response time down 45%.",
+        "Launched neighborhood landing pages; added 300+ qualified leads/quarter."
+      ]
+    },
+    {
+      "title": "Account Manager",
+      "company": "Nimbus",
+      "period": "2016 – 2019",
+      "location": "Giza, EG",
+      "bullets": [
+        "Own 35 SMB accounts; NPS 68.",
+        "Upsold digital packages worth $120k ARR."
+      ]
+    }
+  ],
+
+  "education": [{ "degree": "B.Sc. Business Administration", "school": "Cairo University", "year": "2016" }],
+  "certs": [{ "name": "Google Ads", "issuer": "Google", "year": "2024" }],
+  "languages": ["Arabic (Native)", "English (Professional)"]
+}
